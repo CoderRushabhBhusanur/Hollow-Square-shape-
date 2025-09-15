@@ -1,0 +1,17 @@
+//Square with hollow in middle:
+#include<iostream>
+#include<iomanip>
+using namespace std;
+
+int main()
+{
+    cout<<setw(7)<<setfill('X')<<""<<setfill(' ');//setw set 7 spaces or blocks in first place
+    for(int i=1;i<=5;i++) //comtinue loop for 5 times 
+        cout<<endl<<"X"<<setw(6)<<"X"; //first print X then 6 spaces and then X
+    cout<<endl<<setw(7)<<setfill('X')<<""<<setfill(' '); //as like 1st print 7 X
+    //here first 7 blocks created by setw(7), then setfill used to fill, it will fill X 7 times as said before,
+    //in 2nd line the code will performed for 5 times
+    //in 3rd line first print X then 6 blocks will be blank as said setw(6)and " ".
+    //in 4th line it again print 7 blocks with X.
+    return 0;
+}
